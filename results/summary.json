@@ -1,0 +1,218 @@
+{
+ "numbers": {
+  "NRuns": "450",
+  "NSeeds": "10",
+  "MaxCIAUC": "0.064",
+  "MaxCIAUCAll": "0.089",
+  "MaxRateEffect": "0.083",
+  "MedianRateEffect": "0.021",
+  "SepsisStructMinAUC": "0.59",
+  "SepsisStructMaxAUC": "0.80",
+  "SepsisMaxAUC": "0.80",
+  "SepsisMaxRprec": "0.21",
+  "SepsisBackdateDThree": "0.52",
+  "SepsisBackdateDFive": "0.51",
+  "SepsisBackdateBestRprec": "0.03",
+  "BpicStructMinAUC": "0.79",
+  "BpicStructMaxAUC": "0.95",
+  "BpicMaxAUC": "0.95",
+  "BpicMaxRprec": "0.83",
+  "BpicBackdateDThree": "0.66",
+  "BpicBackdateDFive": "0.51",
+  "BpicBackdateBestRprec": "0.35",
+  "RtfmStructMinAUC": "0.95",
+  "RtfmStructMaxAUC": "0.99",
+  "RtfmMaxAUC": "0.99",
+  "RtfmMaxRprec": "0.80",
+  "RtfmBackdateDThree": "0.67",
+  "RtfmBackdateDFive": "0.57",
+  "RtfmBackdateBestRprec": "0.27",
+  "BackdateCFMin": "0.50",
+  "BackdateCFMax": "0.51",
+  "DFourWorseThanDTwo": "11",
+  "NStructPairs": "12",
+  "DFiveBestCount": "1",
+  "DTwoBestCount": "9",
+  "NPairs": "15",
+  "SepsisCaseMedianDays": "7.2",
+  "SepsisCasePNinetyFiveDays": "163",
+  "SepsisCaseProtSevenD": "49",
+  "SepsisEventTx": "15{,}214",
+  "SepsisDailyTx": "576",
+  "SepsisWeeklyTx": "83",
+  "SepsisHourlyTx": "13{,}804",
+  "SepsisDailyShareOfEventTx": "3.79",
+  "BpicCaseMedianDays": "7.0",
+  "BpicCasePNinetyFiveDays": "31",
+  "BpicCaseProtSevenD": "50",
+  "BpicEventTx": "164{,}506",
+  "BpicDailyTx": "167",
+  "BpicWeeklyTx": "24",
+  "BpicHourlyTx": "3{,}978",
+  "BpicDailyShareOfEventTx": "0.10",
+  "RtfmCaseMedianDays": "226.0",
+  "RtfmCasePNinetyFiveDays": "861",
+  "RtfmCaseProtSevenD": "33",
+  "RtfmEventTx": "561{,}470",
+  "RtfmDailyTx": "4{,}918",
+  "RtfmWeeklyTx": "703",
+  "RtfmDailyShareOfEventTx": "0.88",
+  "WeeklyProtOneDMin": "13",
+  "WeeklyProtOneDMax": "18",
+  "SepsisCovNoneMean": "12",
+  "SepsisCovCaseSevenMean": "55",
+  "SepsisCovDailySevenMean": "100",
+  "BpicCovNoneMean": "46",
+  "BpicCovCaseSevenMean": "73",
+  "BpicCovDailySevenMean": "100",
+  "RtfmCovNoneMean": "61",
+  "RtfmCovCaseSevenMean": "74",
+  "RtfmCovDailySevenMean": "100"
+ },
+ "coverage": {
+  "Sepsis|none|1 d": [
+   0.11920626000000001,
+   0.033333299999999996
+  ],
+  "Sepsis|none|7 d": [
+   0.11920626000000001,
+   0.033333299999999996
+  ],
+  "Sepsis|none|30 d": [
+   0.11920626000000001,
+   0.033333299999999996
+  ],
+  "Sepsis|A2 per case at completion|1 d": [
+   0.28790820819716006,
+   0.2184828397178
+  ],
+  "Sepsis|A2 per case at completion|7 d": [
+   0.55196136351176,
+   0.5082798497108
+  ],
+  "Sepsis|A2 per case at completion|30 d": [
+   0.7839412955780001,
+   0.7628766584900001
+  ],
+  "Sepsis|A5 weekly Merkle root|1 d": [
+   0.249872011329,
+   0.176738304945
+  ],
+  "Sepsis|A5 weekly Merkle root|7 d": [
+   1.0,
+   1.0
+  ],
+  "Sepsis|A5 weekly Merkle root|30 d": [
+   1.0,
+   1.0
+  ],
+  "Sepsis|A4 daily Merkle root|1 d": [
+   1.0,
+   1.0
+  ],
+  "Sepsis|A4 daily Merkle root|7 d": [
+   1.0,
+   1.0
+  ],
+  "Sepsis|A4 daily Merkle root|30 d": [
+   1.0,
+   1.0
+  ],
+  "BPIC2012|none|1 d": [
+   0.45802395999999995,
+   0.3282062
+  ],
+  "BPIC2012|none|7 d": [
+   0.45802395999999995,
+   0.3282062
+  ],
+  "BPIC2012|none|30 d": [
+   0.45802395999999995,
+   0.3282062
+  ],
+  "BPIC2012|A2 per case at completion|1 d": [
+   0.6515169939445601,
+   0.5680459917132
+  ],
+  "BPIC2012|A2 per case at completion|7 d": [
+   0.7272066578107601,
+   0.6618653548522
+  ],
+  "BPIC2012|A2 per case at completion|30 d": [
+   0.9479686742318801,
+   0.9355057798186001
+  ],
+  "BPIC2012|A5 weekly Merkle root|1 d": [
+   0.55314454885228,
+   0.4461107144566
+  ],
+  "BPIC2012|A5 weekly Merkle root|7 d": [
+   1.0,
+   1.0
+  ],
+  "BPIC2012|A5 weekly Merkle root|30 d": [
+   1.0,
+   1.0
+  ],
+  "BPIC2012|A4 daily Merkle root|1 d": [
+   1.0,
+   1.0
+  ],
+  "BPIC2012|A4 daily Merkle root|7 d": [
+   1.0,
+   1.0
+  ],
+  "BPIC2012|A4 daily Merkle root|30 d": [
+   1.0,
+   1.0
+  ],
+  "RTFM|none|1 d": [
+   0.60736564,
+   0.2663733
+  ],
+  "RTFM|none|7 d": [
+   0.60736564,
+   0.2663733
+  ],
+  "RTFM|none|30 d": [
+   0.60736564,
+   0.2663733
+  ],
+  "RTFM|A2 per case at completion|1 d": [
+   0.72109296764272,
+   0.4788697409084
+  ],
+  "RTFM|A2 per case at completion|7 d": [
+   0.7385655892970802,
+   0.5115168626851
+  ],
+  "RTFM|A2 per case at completion|30 d": [
+   0.74958290943868,
+   0.5321024278871
+  ],
+  "RTFM|A5 weekly Merkle root|1 d": [
+   0.65784585439648,
+   0.36069421756559994
+  ],
+  "RTFM|A5 weekly Merkle root|7 d": [
+   1.0,
+   1.0
+  ],
+  "RTFM|A5 weekly Merkle root|30 d": [
+   1.0,
+   1.0
+  ],
+  "RTFM|A4 daily Merkle root|1 d": [
+   1.0,
+   1.0
+  ],
+  "RTFM|A4 daily Merkle root|7 d": [
+   1.0,
+   1.0
+  ],
+  "RTFM|A4 daily Merkle root|30 d": [
+   1.0,
+   1.0
+  ]
+ }
+}

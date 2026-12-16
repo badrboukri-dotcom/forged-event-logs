@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the archived release."
+title: "Can Process Mining Catch a Forged Event Log? Code and results"
+type: software
+license: MIT
+repository-code: "https://github.com/badrboukri-dotcom/forged-event-logs"
+version: "1.0"
+doi: 10.5281/zenodo.25292605
+authors:
+  - family-names: Boukri
+    given-names: Badr
+    affiliation: "LMCSA Laboratory, Faculty of Sciences and Technology, Hassan II University of Casablanca"
+    orcid: "https://orcid.org/0009-0000-3255-6458"
+    email: badr.boukri@gmail.com
+  - family-names: Sbai
+    given-names: Hanae
+    affiliation: "LMCSA Laboratory, Faculty of Sciences and Technology, Hassan II University of Casablanca"
+keywords: [process mining, event log integrity, anomaly detection, blockchain, Merkle anchoring]
+# Add Hanae Sbai's ORCID iD if she has one:   orcid: "https://orcid.org/..."

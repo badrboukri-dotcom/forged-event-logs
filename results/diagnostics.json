@@ -1,0 +1,44 @@
+{
+ "Sepsis": {
+  "model_visible": 13,
+  "model_silent": 22,
+  "activities": 16,
+  "F2 insert perfect fit forged/honest": [
+   0.7619047619047619,
+   0.67444120505345
+  ],
+  "F3 swap perfect fit forged/honest": [
+   0.7142857142857143,
+   0.7774538386783285
+  ],
+  "gap_spread_weighted_median": 0.7198138876779498
+ },
+ "BPIC2012": {
+  "model_visible": 22,
+  "model_silent": 33,
+  "activities": 23,
+  "F2 insert perfect fit forged/honest": [
+   1.0,
+   1.0
+  ],
+  "F3 swap perfect fit forged/honest": [
+   0.8320610687022901,
+   0.9085380116959064
+  ],
+  "gap_spread_weighted_median": 0.3481731777313544
+ },
+ "RTFM": {
+  "model_visible": 9,
+  "model_silent": 13,
+  "activities": 11,
+  "F2 insert perfect fit forged/honest": [
+   0.9900232790156301,
+   0.9951208919470966
+  ],
+  "F3 swap perfect fit forged/honest": [
+   0.9714000665114733,
+   0.969592095709235
+  ],
+  "gap_spread_weighted_median": 0.5560029858152746
+ }
+}

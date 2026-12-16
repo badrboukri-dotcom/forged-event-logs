@@ -1,0 +1,24 @@
+# public logs are fetched by DOI, never committed (4TU terms of use)
+data/
+results/cache/
+results/run.log
+.venv/
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.out
+paper/figures/*.png
+.DS_Store
+paper/*.before_*.tex
+release/zenodo_state.json
+release/*.zip
+# not part of the public release: internal planning, the manuscript (not yet reviewed), the pilot
+PROPOSAL.md
+paper/*
+!paper/generated/
+!paper/figures/
+pilot/*
+!pilot/fetch_data.sh
+results/run_hashrandom.log

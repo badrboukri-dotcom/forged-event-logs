@@ -1,0 +1,4 @@
+log,cases,events,activities,variants,span_days,grid
+Sepsis,1050,15214,16,846,575.1,second
+BPIC2012,13087,164506,23,4336,165.7,second
+RTFM,150370,561470,11,231,4917.0,day

@@ -1,0 +1,47 @@
+{
+  "title": "Can Process Mining Catch a Forged Event Log? Code and results",
+  "upload_type": "software",
+  "description": "Code and results for the MAIDSS 2027 paper by B. Boukri and H. Sbai: five forgeries injected into three public 4TU event logs, five unsupervised detectors, and an exposure and cost analysis of five ledger-anchoring designs. The event logs are not included; a script downloads them from 4TU.ResearchData and checks their SHA-256 hashes.",
+  "creators": [
+    {
+      "name": "Boukri, Badr",
+      "affiliation": "LMCSA, FST Mohammedia, Hassan II University of Casablanca",
+      "orcid": "0009-0000-3255-6458"
+    },
+    {
+      "name": "Sbai, Hanae",
+      "affiliation": "LMCSA, FST Mohammedia, Hassan II University of Casablanca"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "process mining",
+    "event log integrity",
+    "anomaly detection",
+    "blockchain",
+    "Merkle anchoring"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.4121/uuid:915d2bfb-7e84-49ad-a286-dc35f063a460",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4121/uuid:3926db30-f712-4394-aebc-75976070e91f",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4121/uuid:270fd440-1057-4fb9-89a9-b699b47990f5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/badrboukri-dotcom/forged-event-logs/tree/v1.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Contact: Badr Boukri, badr.boukri@gmail.com"
+}

@@ -1,0 +1,15 @@
+log,design,anchor_tx,median_days,p95_days,max_days,protected_1h,protected_1d,protected_7d,protected_30d,protected_365d
+Sepsis,A1 per event,15214,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0
+Sepsis,A2 per case at completion,1050,7.1698,163.1659,422.3239,0.117721,0.191534,0.491324,0.7547,0.995136
+Sepsis,A3 hourly Merkle root,13804,0.0312,0.0417,0.0417,1.0,1.0,1.0,1.0,1.0
+Sepsis,A4 daily Merkle root,576,0.5625,0.8018,1.0,0.017287,1.0,1.0,1.0,1.0
+Sepsis,A5 weekly Merkle root,83,3.5042,6.7021,6.9988,0.002103,0.14835,1.0,1.0,1.0
+BPIC2012,A1 per event,164506,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0
+BPIC2012,A2 per case at completion,13087,7.0424,30.9918,91.4553,0.276422,0.357014,0.496669,0.903997,1.0
+BPIC2012,A3 hourly Merkle root,3978,0.0209,0.0395,0.0417,1.0,1.0,1.0,1.0,1.0
+BPIC2012,A4 daily Merkle root,167,0.4424,0.6561,1.0,0.002827,1.0,1.0,1.0,1.0
+BPIC2012,A5 weekly Merkle root,24,2.5279,6.549,6.9997,0.000614,0.175507,1.0,1.0,1.0
+RTFM,A1 per event,561470,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0
+RTFM,A2 per case at completion,150370,226.0,861.0,4372.0,0.27841,0.289652,0.334153,0.362213,0.55995
+RTFM,A4 daily Merkle root,4918,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+RTFM,A5 weekly Merkle root,703,4.0,7.0,7.0,0.0,0.128568,1.0,1.0,1.0
