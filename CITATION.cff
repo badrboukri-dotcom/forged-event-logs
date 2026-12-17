@@ -4,8 +4,8 @@ title: "Can Process Mining Catch a Forged Event Log? Code and results"
 type: software
 license: MIT
 repository-code: "https://github.com/badrboukri-dotcom/forged-event-logs"
-version: "1.0"
-doi: 10.5281/zenodo.25292605
+version: "1.1"
+doi: 10.5281/zenodo.25292604
 authors:
   - family-names: Boukri
     given-names: Badr

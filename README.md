@@ -72,4 +72,9 @@ Badr Boukri, badr.boukri@gmail.com
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper and the archived release, doi:10.5281/zenodo.25292605 (https://doi.org/10.5281/zenodo.25292605).
+See `CITATION.cff`. Please cite the paper and the archived release, doi:10.5281/zenodo.25292604 (https://doi.org/10.5281/zenodo.25292604). This DOI always points to the latest version. Each version also has its own DOI, listed on the Zenodo page.
+
+## Versions
+
+- **1.1** (December 2026). `code/analyse.py` adds two significance tests for the comparison of D2 and D4 on the forgeries F1–F4: an exact sign test over the 12 log–forgery settings and a paired Wilcoxon test over the ten seeds in each setting. The results are written to `paper/generated/numbers.tex` (`\DTwoDFourSignP`, `\DTwoDFourWilcoxonSig`) and `results/summary.json`. Table spacing in the generated LaTeX tables was adjusted. No earlier number changed.
+- **1.0** (December 2026). First release, doi:10.5281/zenodo.25292605.

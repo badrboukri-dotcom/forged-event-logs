@@ -31,6 +31,8 @@
   "BackdateCFMax": "0.51",
   "DFourWorseThanDTwo": "11",
   "NStructPairs": "12",
+  "DTwoDFourSignP": "0.006",
+  "DTwoDFourWilcoxonSig": "11",
   "DFiveBestCount": "1",
   "DTwoBestCount": "9",
   "NPairs": "15",

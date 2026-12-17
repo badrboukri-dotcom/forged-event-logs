@@ -10,6 +10,7 @@ scopes deposit:write and deposit:actions.
   python3 release/zenodo.py apply     # write the reserved DOI into CITATION.cff, README.md,
                                        # paper/references.bib and the paper's availability text
   python3 release/zenodo.py update    # push edited .zenodo.json metadata to the draft (still private)
+  python3 release/zenodo.py newversion  # after a publish: private draft for the next VERSION, files removed
   python3 release/zenodo.py upload F  # upload the release archive F to the draft
   python3 release/zenodo.py publish --yes-publish   # PERMANENT: makes the record public
   python3 release/zenodo.py discard   # delete the draft (only before publishing)
@@ -23,7 +24,7 @@ import urllib.request
 API = "https://zenodo.org/api"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "release" / "zenodo_state.json"
-VERSION = "1.0"
+VERSION = "1.1"
 
 
 def _token():
@@ -103,6 +104,34 @@ def apply():
     print("DOI", doi, "written to CITATION.cff, README.md, references.bib and the paper")
 
 
+def newversion():
+    """Open a private draft for a new version of the published record, without files.
+
+    Zenodo copies the previous version's metadata and files into the draft. The copied
+    files are removed here, the metadata is replaced from .zenodo.json with today's date,
+    and the published version's state is kept under "previous"."""
+    st = json.loads(STATE.read_text())
+    if not st.get("published"):
+        sys.exit("the current deposition is an unpublished draft: use update/upload instead")
+    d = _call("POST", f"{API}/deposit/depositions/{st['id']}/actions/newversion")
+    draft = _call("GET", d["links"]["latest_draft"])
+    for f in draft.get("files", []):
+        _call("DELETE", f"{API}/deposit/depositions/{draft['id']}/files/{f['id']}")
+    import datetime
+    md = _metadata()
+    md["publication_date"] = datetime.date.today().isoformat()
+    _call("PUT", f"{API}/deposit/depositions/{draft['id']}", json.dumps({"metadata": md}).encode())
+    draft = _call("GET", f"{API}/deposit/depositions/{draft['id']}")
+    prev = {k: st[k] for k in ("id", "doi", "record") if k in st}
+    new = {"id": draft["id"], "doi": draft["metadata"]["prereserve_doi"]["doi"],
+           "conceptrecid": st.get("conceptrecid"), "conceptdoi": st.get("conceptdoi"),
+           "bucket": draft["links"]["bucket"], "html": draft["links"]["html"], "published": False,
+           "version": VERSION, "previous": st.get("previous", []) + [prev]}
+    STATE.write_text(json.dumps(new, indent=1) + "\n")
+    print(f"new version {VERSION}: private draft {new['html']} | reserved DOI {new['doi']} |",
+          len(draft.get("files", [])), "files left in the draft")
+
+
 def upload(paths):
     st = json.loads(STATE.read_text())
     for p in map(pathlib.Path, paths):
@@ -136,6 +165,8 @@ if __name__ == "__main__":
         apply()
     elif cmd == "update":
         update()
+    elif cmd == "newversion":
+        newversion()
     elif cmd == "upload":
         upload(sys.argv[2:])
     elif cmd == "publish" and "--yes-publish" in sys.argv:

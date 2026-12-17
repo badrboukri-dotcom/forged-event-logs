@@ -22,3 +22,5 @@ paper/*
 pilot/*
 !pilot/fetch_data.sh
 results/run_hashrandom.log
+# conference talk (kept locally, not part of the code release)
+presentation/
